@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="《時光沈澱的場域與人情味》定格動畫與空間敘事專案。" />
+    <title>時光沈澱的場域與人情味</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23171816'/></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav" aria-label="主要導覽">
+      <a class="brand" href="#top" aria-label="回到頁首">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Timefield</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="#work">創作</a>
+        <a href="#about">創作理念</a>
+        <a href="#contact">製作團隊</a>
+      </nav>
+      <a class="contact-link" href="#contact">專案資訊 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 定格動畫 · 空間敘事創作</p>
+          <h1 id="hero-title">時光沈澱的場域，<br />與未曾遠去的人情味。</h1>
+        </div>
+        <div class="hero-aside">
+          <p>以定格動畫與實體微縮場景，記錄 90 年代末台灣街區的記憶、日常與情感。</p>
+          <a class="text-link" href="#work">觀看專案 <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="film-exhibition" id="film" aria-labelledby="film-title">
+        <div class="film-heading">
+          <div>
+            <p class="section-label">影像展映 · 定鏡偶動畫</p>
+            <h2 id="film-title">雨後，老街仍亮著。</h2>
+          </div>
+          <p>關節木偶、老屋與老樹採固定鏡頭呈現，每秒 12 格演出；搭配雨聲、屋簷滴水與遠雷環境音。</p>
+        </div>
+        <div class="film-player">
+          <div class="film-screen">
+            <canvas class="film-canvas" width="960" height="500" role="img" aria-label="原創偶動畫：雨夜老街裡，旅人與守店人一起種下一棵樹">
+              這是一段原創手繪風格動畫，描繪旅人與老街守店人在雨夜中種下一棵樹。
+            </canvas>
+            <div class="film-vignette" aria-hidden="true"></div>
+            <span class="film-counter" aria-live="polite">01 / 12 · 00:00</span>
+            <p class="film-caption" aria-live="polite">雨落老街，夜色初醒。</p>
+            <span class="film-grain" aria-hidden="true"></span>
+          </div>
+          <div class="film-controls">
+            <button class="film-toggle" type="button" aria-pressed="false">▶ 播放偶動畫</button>
+            <button class="film-sound" type="button" aria-pressed="true">環境音：開</button>
+            <ol class="film-progress" aria-label="短片播放進度">
+              <li class="current"></li><li></li><li></li><li></li><li></li><li></li>
+              <li></li><li></li><li></li><li></li><li></li><li></li>
+            </ol>
+            <span class="film-duration">定鏡 · 雨夜環境音 · 01:00</span>
+          </div>
+          <p class="film-audio-status" role="status" aria-live="polite"></p>
+          <audio class="film-audio" src="assets/rain-ambience.wav" preload="auto"></audio>
+        </div>
+      </section>
+
+      <section class="project-stage" id="work" aria-label="精選作品">
+        <div class="project-stage-heading">
+          <p>CASE STUDY <span>01 — 03</span></p>
+          <h2>老街的形狀，<br />人情的溫度。</h2>
+        </div>
+        <article class="featured project-card">
+          <button class="featured-visual photo-item" type="button" data-full="assets/IMG_4524.jpeg" aria-label="放大查看老街中藥行">
+            <img src="assets/IMG_4524.jpeg" alt="老街中藥行內的店主、藥櫃與玻璃罐" />
+          </button>
+          <div class="photo-origin">
+            <span>照片故事／專題情境想像</span>
+            <p>雨後的中藥行裡，店主照常整理藥櫃、秤藥配藥。街景在改變，老店的燈卻一直亮著；這份日常，正是故事裡阿公守著店面的溫柔。</p>
+          </div>
+          <div class="project-meta">
+            <div>
+              <p>01 — 定格動畫／場景美術</p>
+              <h2>時光沈澱的場域與人情味</h2>
+            </div>
+            <a class="round-link" href="#about" aria-label="查看專案故事">↗</a>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <button class="visual photo-item" type="button" data-full="assets/IMG_4527.jpeg" aria-label="放大查看廟埕香爐與龍柱">
+              <img src="assets/IMG_4527.jpeg" alt="廟埕香爐與石雕龍柱的細節" />
+            </button>
+            <div class="photo-origin">
+              <span>照片故事／專題情境想像</span>
+              <p>香煙繞過龍柱，廟埕仍守著街坊的祈願與相逢。返鄉青年經過這座熟悉的廟宇，想起長輩帶他來祈福的午後，也重新感覺到故鄉的牽引。</p>
+            </div>
+            <div class="project-meta">
+              <div>
+                <p>02 — 場景田調／地方信仰</p>
+                <h2>廟埕與街區記憶</h2>
+              </div>
+              <a class="round-link" href="#about" aria-label="查看角色與空間設計">↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <button class="visual photo-item" type="button" data-full="assets/IMG_4528.jpeg" aria-label="放大查看老街騎樓空間">
+              <img src="assets/IMG_4528.jpeg" alt="老街騎樓的空間與生活場景" />
+            </button>
+            <div class="photo-origin">
+              <span>照片故事／專題情境想像</span>
+              <p>騎樓一路延伸，店家忙著做生意，街坊停下來聊幾句。青年沿著這條老路走回雜貨店，雨水帶回熟悉的氣味，也讓他重新想起與這片土地的連結。</p>
+            </div>
+            <div class="project-meta">
+              <div>
+                <p>03 — 空間調查／街道生活</p>
+                <h2>騎樓裡的日常風景</h2>
+              </div>
+              <a class="round-link" href="#contact" aria-label="查看專案與製作資訊">↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <p class="section-label">創作理念</p>
+        <div class="about-copy">
+          <h2>讓消失的街角，<br />再次留下。</h2>
+          <p>本專題以田野調查、實體微型模型與定格動畫，重現 90 年代末期台灣的常民生活。作品聚焦斑駁招牌、木製櫃台、雨後巷弄與街坊互動，透過細膩質感喚起觀者對集體記憶與人際溫度的共鳴。</p>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="section-label">製作團隊</p>
+        <a href="#top">
+          <span>台南應用科技大學 多媒體動畫系</span>
+          <strong>郭宸均 × 凃承希</strong>
+          <b aria-hidden="true">↗</b>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Timefield Project</span>
+      <div>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </footer>
+
+    <dialog class="lightbox" aria-label="照片放大檢視">
+      <button class="lightbox-close" type="button" aria-label="關閉">×</button>
+      <img src="" alt="" />
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
